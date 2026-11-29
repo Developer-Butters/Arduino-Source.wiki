@@ -29,6 +29,7 @@ These labels describe the route; an inventory entry is not a gameplay sign-off. 
 - 03.02 - Jupiter to Mount Coronet
 - 03.03 - Mount Coronet
 - 03.04 - Coronet to Hearthome
+  - **03.03 end / 03.04 start** — Outside Mount Coronet on Route 208 after the first Cyrus meeting. Stand on the cave-exit landing between the Route 208 sign and the west end of the bridge, facing east toward the bridge. Repel is active and menus and dialogue are closed.
 - 03.05 - Hearthome to Lost Tower
 - 03.06 - Lost Tower (ends after Escape Rope resolves)
 - 03.07 - Route 209 to Veilstone Gym

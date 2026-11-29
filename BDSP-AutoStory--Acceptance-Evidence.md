@@ -13,7 +13,7 @@ Updated 22 November 2026. This is an evidence record, not another task board. Th
 
 ## Scoped audit results
 
-- Normal handoffs: source and completed recording reviewed, including observed automatic recoveries. 03.03/03.04 is outside Mount Coronet on Route 208 west of the bridge; description correction is deferred until after the repeat.
+- Normal handoffs: source and completed recording reviewed, including observed automatic recoveries. The 03.03/03.04 handoff was observed outside Mount Coronet on Route 208 west of the bridge. The recording at 01:21:25 shows the player facing east on the cave-exit landing between the Route 208 sign and the bridge. The save log shows 03.04 starting from this landing before expiring Repel. See the [Checkpoint Inventory](BDSP-AutoStory-%E2%80%94-Checkpoint-Inventory#segment-03) for the setup wording.
 - Optional trainers: recent recordings cover fought and bypassed paths for the Route 204 Bug Catcher, Skyler, Maria and Lexie. Derek has both fight and local bypass/continuation evidence; the bypass attempt later reset at an unrelated alignment. Justin's return passage is an already-defeated path, not an undefeated first-visit dodge. Unobserved alternatives remain Phase 2 work.
 - Ordinary partners/doubles and secondary-Pokémon fainting/redeposit passed. Historical Starly evolution cleanup remains separate supporting evidence; current run used Shinx.
 - Accounting: 379 logged PP deductions, 35 restorations and 15 reloads reconcile. This verifies the tracked ledger, not independent OCR of every actual PP value.
