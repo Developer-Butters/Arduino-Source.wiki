@@ -12,7 +12,8 @@ These labels describe the route; an inventory entry is not a gameplay sign-off. 
 - 00.06 - Jubilife to Poketch
 
 #### Segment 01
-- 01.01 - Maxed Starter from Home
+- 01.01 - Jubilife Pokemon Center
+  - **Start** — In front of the Jubilife Pokemon Center PC. Face north with menus closed.
 - 01.02 - Oreburgh Mine
 - 01.03 - Oreburgh Gym
 
@@ -29,7 +30,7 @@ These labels describe the route; an inventory entry is not a gameplay sign-off. 
 - 03.02 - Jupiter to Mount Coronet
 - 03.03 - Mount Coronet
 - 03.04 - Coronet to Hearthome
-  - **03.03 end / 03.04 start** — Outside Mount Coronet on Route 208 after the first Cyrus meeting. Stand on the cave-exit landing between the Route 208 sign and the west end of the bridge, facing east toward the bridge. Repel is active and menus and dialogue are closed.
+  - **03.03 end / 03.04 start** — Route 208 cave-exit landing, between the sign and the west end of the bridge. Face east with Repel active. Close menus and dialogue.
 - 03.05 - Hearthome to Lost Tower
 - 03.06 - Lost Tower (ends after Escape Rope resolves)
 - 03.07 - Route 209 to Veilstone Gym
@@ -87,3 +88,7 @@ These labels describe the route; an inventory entry is not a gameplay sign-off. 
 - 09.09 - Lucian
 - 09.10 - Cynthia and Hall of Fame
 - 09.11 - Fly destination test (diagnostic only)
+
+## Planned start-point screenshots
+
+Each shared checkpoint handoff will use one screenshot for the outgoing checkpoint end and the incoming checkpoint start. See [Future work #6](https://github.com/Developer-Butters/Arduino-Source/issues/6#checkpoint-start-point-screenshot-inventory).
